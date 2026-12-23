@@ -15,36 +15,34 @@ Website project for **Innovation Platform Solutions (IPS-EGY)**, part of IPS Gro
 
 Profile versions and Canva links are tracked in the private `ips-egy-profile` repository. Never put Canva edit links in this public repository.
 
-## Structure
+## Structure (published files — do not move or rename)
 
 ```text
 ips-egy-site/
-├── README.md     # This file
-├── index.html    # Home page
-├── CNAME         # Custom domain — do not delete
-└── assets/       # Images, CSS, and JavaScript
+├── README.md   # This file
+├── CNAME       # Custom domain — do not delete
+├── index.html  # Home page
+└── i18n.js     # Translations
 ```
 
 ## Editing and deploying
 
 1. Edit files on the `main` branch.
-2. Commit the change — GitHub Pages redeploys automatically.
+2. Commit — GitHub Pages redeploys automatically.
 3. Check https://ips-egy.com after deploying.
 
 ## Do not break the live site
 
 - Do not rename this repository or the `main` branch.
 - Do not delete or change `CNAME` or the Pages settings (**Settings → Pages**) unless the domain is intentionally changing.
-- Do not move, rename, or delete published files without updating every website link that points to them in the same change.
+- Do not move, rename, or delete published files without updating every link that points to them in the same change.
 
 ## Scalable company structure
-
-Every company has one website project and one private profile project:
 
 | Company | Website project | Profile project (private) | Live site |
 |---|---|---|---|
 | TurboTechnik | `turbotechnik-site` | `turbotechnik-profile` | https://turbotechnikmt.com |
 | IPS Group (IPS-EGY) | `ips-egy-site` | `ips-egy-profile` | https://ips-egy.com |
-| Smart Cloud | `smart-cloud-site` | `smart-cloud-profile` | _To launch_ |
+| Smart Cloud | `smart-cloud-site` | `smart-cloud-profile` | _To launch (page currently in `turbotechnik-site`)_ |
 
 To add a company: create `<company>-site` and `<company>-profile` (private), copy this README structure, and add a row to the table in every README.
