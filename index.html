@@ -25,7 +25,7 @@
   --cyan:#25e6ff; --sky:#0096ff; --aqua:#6ff5e8; --violet:#7b2ff7; --deep:#3b0070;
   --text:#eaf7ff; --muted:#a9c6d8; --muted2:#7e9db3;
   --grad:linear-gradient(92deg,var(--aqua),var(--cyan)     38%,var(--sky)     72%,var(--violet));
-  --r:18px;--max:1180px;--head:72px;
+  --r:18px;--max:none;--head:72px;
   --shadow:0 24px 60px rgba(0,0,0,.45);
 }
      html{scroll-behavior:smooth}
@@ -43,7 +43,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
 a{color:var(--cyan);text-decoration:none}
 a:hover{text-decoration:underline}
 img,svg{display:block}
-.wrap{position:relative;z-index:1;max-width:var(--max);margin:0 auto;padding:0 22px}
+.wrap{position:relative;z-index:1;max-width:none;margin:0;padding:0 clamp(20px,3vw,48px)}
 section{padding:92px 0 10px}
 .kicker{letter-spacing:.24em;font-size:12px;font-weight:700;color:var(--cyan);text-transform:uppercase}
 h1{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-.02em;font-weight:800}
@@ -60,7 +60,7 @@ h3{font-size:19px;font-weight:750}
 
 /* ---------- header / nav ---------- */
 header{position:fixed;inset:0 0 auto 0;height:var(--head);z-index:60;background:rgba(4,16,31,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.hbar{max-width:var(--max);margin:0 auto;height:100%;padding:0 22px;display:flex;align-items:center;gap:26px}
+.hbar{max-width:none;margin:0;height:100%;padding:0 200px 0 clamp(20px,3vw,48px);display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:12px;color:var(--text);flex:none}
 .brand:hover{text-decoration:none}
 .brand .mark{width:46px;height:auto}
