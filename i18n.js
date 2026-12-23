@@ -1,0 +1,1 @@
+(function(){var s=document.createElement('script');s.src='https://turbotechnikmt.com/i18n.js';s.onload=function(){var el=document.querySelector('.lang-switch');if(el){el.style.cssText='position:fixed;top:76px;inset-inline-end:14px;z-index:9999;box-shadow:0 8px 24px #0006';document.body.appendChild(el);}};document.head.appendChild(s);})();
