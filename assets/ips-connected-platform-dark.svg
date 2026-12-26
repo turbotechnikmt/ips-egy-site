@@ -4,10 +4,7 @@
 <path fill="#1746FF" d="M166 44 L224 44 L166 115 L224 186 L166 186 L108 115 Z"/>
 <path fill="none" stroke="#00D7F2" stroke-width="10" stroke-linecap="round" d="M36 115 H116"/>
 <path fill="none" stroke="#19BFFF" stroke-width="10" stroke-linecap="round" d="M142 115 H224"/>
-<circle cx="129" cy="115" r="17" fill="#19BFFF"/>
-<circle cx="129" cy="115" r="7" fill="#061B2D"/>
-<path fill="#FFFFFF" d="M280 48 H318 V182 H280 Z"/>
-<path fill-rule="evenodd" fill="#FFFFFF" d="M354 48 H452 Q518 48 518 104 Q518 160 452 160 H392 V182 H354 Z M392 80 V128 H448 Q480 128 480 104 Q480 80 448 80 Z"/>
-<path fill="#FFFFFF" d="M682 48 Q604 48 574 82 Q550 110 574 138 Q596 164 650 168 L682 170 Q724 172 724 148 Q724 128 682 124 L644 120 Q612 116 612 96 Q612 76 650 76 H724 V48 Z M574 182 H724 V154 H574 Z"/>
-<text x="282" y="216" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="7" fill="#FFFFFF">INNOVATION PLATFORM SOLUTION</text>
+<circle cx="129" cy="115" r="17" fill="#19BFFF"/><circle cx="129" cy="115" r="7" fill="#061B2D"/>
+<text x="268" y="178" font-family="Arial, Helvetica, sans-serif" font-size="158" font-weight="900" letter-spacing="6" fill="#FFFFFF">IPS</text>
+<text x="274" y="218" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="6.5" fill="#FFFFFF">INNOVATION PLATFORM SOLUTION</text>
 </svg>
