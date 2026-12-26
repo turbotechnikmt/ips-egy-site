@@ -4,14 +4,19 @@ on:
     paths: ['.github/workflows/fix-ips-logo.yml']
 permissions:
   contents: write
+concurrency:
+  group: fix-ips-logo
+  cancel-in-progress: true
 jobs:
   fix:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Normalize to exact approved blob and swap references
         run: |
-          python3 -c "p='assets/IPS_Connected_Platform_Dark.svg'; lines=[l.strip() for l in open(p).read().splitlines() if l.strip()]; ind=[0,2,2,2,2,2,2,6,6,6,6]; assert len(lines)==11, len(lines); open(p,'w').write(chr(10).join(' '*i+l for i,l in zip(ind,lines))+chr(10))"
+          python3 -c "p='assets/IPS_Connected_Platform_Dark.svg'; lines=[l.strip() for l in open(p).read().splitlines() if l.strip()]; ind=[0,0,0,0,0,0,0,4,4,4,4]; assert len(lines)==11, len(lines); open(p,'w').write(chr(10).join(' '*i+l for i,l in zip(ind,lines)))"
           hash=$(git hash-object assets/IPS_Connected_Platform_Dark.svg)
           echo "blob=$hash bytes=$(wc -c < assets/IPS_Connected_Platform_Dark.svg) paths=$(grep -o '<path' assets/IPS_Connected_Platform_Dark.svg | wc -l)"
           test "$hash" = "642d82d5bfb7d8bbdff7ea11b8067888c6e875aa"
