@@ -1,0 +1,24 @@
+name: IPS Concept B optical balance
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import pathlib, re
+          p=pathlib.Path('index.html'); s=p.read_text()
+          s=s.replace('<span><b>IPS</b><small>Innovation Platform Solution</small></span>','')
+          s=s.replace('<p class="wordmark">IPS<small>Innovation Platform Solution</small></p>','')
+          css='<style>/* IPS Concept B optical v2 */ .brand img,.mark{width:200px!important;height:auto!important} .logo-lg{width:220px!important;height:auto!important} @media (max-width:640px){.brand img,.mark{width:150px!important} .logo-lg{width:170px!important}}</style>'
+          if 'optical v2' not in s: s=s.replace('</head>',css+'</head>',1)
+          p.write_text(s); print('patched')
+          PY
+          rm .github/workflows/optical-balance-ips.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -m "IPS Concept B optical balance: remove duplicate descriptor, logo sizing" && git push
