@@ -28,11 +28,6 @@ function applyFooter(){
 }
 function setLang(l){if(F.g07[l]){lang=l;applyFooter();}}
 /* Deterministic language-change handling, scoped to the footer. */
-document.addEventListener('click',function(e){
-  var b=e.target.closest&&e.target.closest('button,a');if(!b)return;
-  var t=(b.textContent||'').trim().toUpperCase();
-  var map={EN:'en',AR:'ar',RU:'ru',ZH:'zh'};if(map[t])setLang(map[t]);
-});
 new MutationObserver(function(){
   var l=(document.documentElement.lang||'en').slice(0,2);if(l!==lang)setLang(l);else applyFooter();
 }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
